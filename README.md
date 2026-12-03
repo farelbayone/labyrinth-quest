@@ -1,6 +1,6 @@
 # Labyrinth Quest
 
-A fast, glowing maze game with **10,000 procedurally generated levels**. Every level is seeded, so it is identical on every device, and difficulty ramps up the further you go. Inspired by the tiny maze game on kids' toy cameras, rebuilt with modern visuals and gameplay.
+A fast, glowing maze game with **10,000 procedurally generated levels**. Every level is seeded, so the same level always generates the same maze on a given screen size, and difficulty ramps up the further you go. Inspired by the tiny maze game on kids' toy cameras, rebuilt with modern visuals and gameplay.
 
 **Live demo:** `https://farelbayone.github.io/labyrinth-quest/`
 
