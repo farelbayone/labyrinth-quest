@@ -21,7 +21,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/farelbayone/labyrinthquest.git"
+    "url": "git+https://github.com/farelbayone/labyrinth-quest.git"
   },
-  "homepage": "https://farelbayone.github.io/labyrinthquest/"
+  "homepage": "https://farelbayone.github.io/labyrinth-quest/"
 }
