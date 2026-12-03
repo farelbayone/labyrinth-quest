@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Labyrinth Quest: a browser maze game with 10,000 procedurally generated levels, fog of war and an optional online leaderboard.">
+<meta name="author" content="Farel Bayone Meijabar">
+<title>Labyrinth Quest · 10,000 Levels · Farel Bayone Meijabar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap">
+  <h1>Labyrinth Quest</h1>
+  <div class="stats"><b id="sl">Level 1</b><b id="ss">0 steps</b><b id="stm">0.0 s</b></div>
+</header>
+
+<nav class="wrap toolbar" aria-label="Game controls">
+  <button id="bh">Hint (3)</button>
+  <button id="br">Restart</button>
+  <button id="bl">Leaderboard</button>
+  <span class="jump"><input id="gi" type="number" min="1" max="10000" placeholder="Level" aria-label="Jump to level"><button id="bg">Go</button></span>
+</nav>
+
+<main id="stage">
+  <div id="frame">
+    <canvas id="c" aria-label="Maze"></canvas>
+    <div id="ov" class="modal"><h2 id="ot"></h2><div id="stars"></div><p id="om"></p><button class="pri" id="bn">Next level</button></div>
+  </div>
+</main>
+
+<div id="pad">
+  <button class="u" data-k="0" aria-label="Up">▲</button>
+  <button data-k="3" aria-label="Left">◀</button>
+  <button data-k="2" aria-label="Down">▼</button>
+  <button data-k="1" aria-label="Right">▶</button>
+</div>
+
+<footer class="wrap">
+  <span class="hintline">Arrow keys / WASD / swipe to move</span>
+  <span class="mark">© 2026 <strong>Farel Bayone Meijabar</strong></span>
+</footer>
+
+<div id="lb" class="modal fixed" role="dialog" aria-label="Leaderboard">
+  <div class="card">
+    <h2>Leaderboard</h2>
+    <label class="nm">Your name <input id="pn" maxlength="20" placeholder="Anonymous"></label>
+    <ol id="lbl"></ol>
+    <p id="lbn" class="note"></p>
+    <button class="pri" id="lbc">Close</button>
+  </div>
+</div>
+
+<script>window.MAZE_API_URL = ""; // set to your deployed backend URL (e.g. https://my-maze.onrender.com) or leave empty</script>
+<script src="game.js"></script>
+</body>
+</html>

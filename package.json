@@ -1,0 +1,27 @@
+{
+  "name": "labyrinthquest",
+  "version": "1.0.0",
+  "description": "Labyrinth Quest: 10,000 procedurally generated maze levels with fog of war and an optional online leaderboard.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "maze",
+    "game",
+    "canvas",
+    "javascript",
+    "nodejs",
+    "githubpages"
+  ],
+  "author": "Farel Bayone Meijabar",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farelbayone/labyrinthquest.git"
+  },
+  "homepage": "https://farelbayone.github.io/labyrinthquest/"
+}
